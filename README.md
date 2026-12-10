@@ -1,3 +1,22 @@
+> [!IMPORTANT]
+> ## This SDK has been discontinued
+>
+> This SDK has been superseded by the new unified AcaiaSDK.
+>
+> This repository is no longer maintained or supported and is retained for historical reference only.
+>
+> All existing and new integrations should migrate to the new SDK.
+>
+> **New official SDK:**
+> [AcaiaSDK] https://github.com/acaia/AcaiaSDK
+>
+> Thank you to all developers who have contributed to and supported this project over the years.
+
+***
+***
+***
+
+
 
 # Acaia SDK for Android
 This Acaia SDK version supports the following scales:
